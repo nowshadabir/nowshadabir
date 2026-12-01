@@ -1,5 +1,15 @@
 # 💫 About Me:
-### Hi there, I'm Kazi Nowshad Abir 👋<br><br>I'm a Frontend Developer and the Managing Director of **Vivago Technologies**. I specialize in building minimalist, premium, and glassmorphic interfaces, turning complex system architectures into seamless user experiences.<br><br>**🚀 What I'm currently working on:**<br>* **LodgeOS:** Developing a comprehensive, web-based operating system tailored for hotel management.<br>* **Finde:** Architecting the MVP features and modular structure for a massive daily-life super app.<br>* **Ontomeel:** Managing the deployment of a client library management system and online bookstore.<br><br>**💻 Tech Stack & Tools:**<br>* **Frontend:** Next.js, Tailwind CSS, Figma (UI/UX)<br>* **Backend & Database:** Node.js, PostgreSQL, MySQL<br>* **Cloud & Deployment:** Vercel, Hostinger<br>* **Design & Visual Assets:** Adobe Photoshop, Adobe Illustrator<br>* **Environment:** Pop!_OS (Linux)<br>* **Other Interests:** Exploring multimodal AI integrations and network security testing.<br><br>📫 Open to collaborations on clean UI design, scalable full-stack apps, or chatting about the best Linux setups!
+### Kazi Nowshad Abir
+
+Frontend developer and co-founder at **Vivago Technologies**. I spend most of my time turning clean UI concepts into fast, minimal web apps and SaaS products. Big on performance, subtle details, and interfaces that stay out of the way.
+
+---
+
+**Currently building**
+- **Vivago Technologies** — Leading frontend and product design across our agency and internal tools.
+- **MicroCampus & LodgeOS** — Cloud SaaS platforms for school and hospitality management.
+- **Finde** — Co-building a lifestyle and local discovery app.
+- **Open Source** — Creator of `vroute` (local DNS & SSL router CLI) and `Snackgnito` (isolated tab sessions for Chrome).
 
 
 ## 🌐 Socials:
